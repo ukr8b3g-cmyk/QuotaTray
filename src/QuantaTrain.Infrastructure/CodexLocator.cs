@@ -71,6 +71,40 @@ public static class CodexLocator
         }
         yield return Path.Combine(userProfile, ".codex", "bin", "codex.exe");
         yield return Path.Combine(localAppData, "Programs", "Codex", "codex.exe");
+        var programFiles = Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles);
+        if (!string.IsNullOrWhiteSpace(programFiles))
+        {
+            foreach (var candidate in GetDesktopCandidates(Path.Combine(programFiles, "WindowsApps")))
+            {
+                yield return candidate;
+            }
+        }
+    }
+
+    internal static IReadOnlyList<string> GetDesktopCandidates(string windowsApps)
+    {
+        const string publisherId = "2p2nqsd0c76g0";
+        try
+        {
+            return Directory.EnumerateDirectories(windowsApps, "OpenAI.Codex_*")
+                .Select(directory => (Directory: directory, Parts: Path.GetFileName(directory).Split('_')))
+                .Where(item => item.Parts.Length == 5 &&
+                    item.Parts[0] == "OpenAI.Codex" &&
+                    item.Parts[2] is "x64" or "arm64" &&
+                    item.Parts[3].Length == 0 &&
+                    item.Parts[4] == publisherId)
+                .Select(item => (item.Directory, Version: Version.TryParse(item.Parts[1], out var version) ? version : null))
+                .Where(item => item.Version is not null)
+                .OrderByDescending(item => item.Version)
+                .ThenBy(item => item.Directory, StringComparer.OrdinalIgnoreCase)
+                .Select(item => Path.Combine(item.Directory, "app", "resources", "codex.exe"))
+                .ToArray();
+        }
+        catch (Exception exception) when (
+            exception is UnauthorizedAccessException or IOException)
+        {
+            return [];
+        }
     }
 
     internal static IReadOnlyList<string> GetStandaloneCandidates(string userProfile)

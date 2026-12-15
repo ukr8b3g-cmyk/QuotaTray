@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.14 - 2026-12-15
+
+- Detect the CLI bundled with the official Microsoft Store / MSIX Codex desktop app after existing CLI paths.
+
 ## 0.2.13 - 2026-11-27
 
 - Add opt-in Windows tray notifications for new stable releases. While running, QuantaTray checks the public GitHub latest-release API at most once every 24 hours.

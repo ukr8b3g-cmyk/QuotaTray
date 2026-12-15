@@ -1,6 +1,6 @@
 # QuantaTray
 
-[日本語](#日本語) · [English](#english) · [Windows Installer](https://github.com/ukr8b3g-cmyk/QuotaTray/releases/download/v0.2.13/QuantaTray-v0.2.13-win-x64-setup.exe) · [Portable ZIP](https://github.com/ukr8b3g-cmyk/QuotaTray/releases/download/v0.2.13/QuantaTray-v0.2.13-win-x64-portable.zip) · [SHA-256](https://github.com/ukr8b3g-cmyk/QuotaTray/releases/download/v0.2.13/SHA256SUMS.txt)
+[日本語](#日本語) · [English](#english) · [Windows Installer](https://github.com/ukr8b3g-cmyk/QuotaTray/releases/download/v0.2.14/QuantaTray-v0.2.14-win-x64-setup.exe) · [Portable ZIP](https://github.com/ukr8b3g-cmyk/QuotaTray/releases/download/v0.2.14/QuantaTray-v0.2.14-win-x64-portable.zip) · [SHA-256](https://github.com/ukr8b3g-cmyk/QuotaTray/releases/download/v0.2.14/SHA256SUMS.txt)
 
 ## 日本語
 
@@ -12,17 +12,17 @@ OpenAI Codexの週間利用枠、次回リセット、リセット券、ロー�
 
 ### ダウンロード
 
-- [Windows Installer（推奨）](https://github.com/ukr8b3g-cmyk/QuotaTray/releases/download/v0.2.13/QuantaTray-v0.2.13-win-x64-setup.exe)
-- [Portable ZIP](https://github.com/ukr8b3g-cmyk/QuotaTray/releases/download/v0.2.13/QuantaTray-v0.2.13-win-x64-portable.zip)
-- [SHA-256チェックサム](https://github.com/ukr8b3g-cmyk/QuotaTray/releases/download/v0.2.13/SHA256SUMS.txt)
+- [Windows Installer（推奨）](https://github.com/ukr8b3g-cmyk/QuotaTray/releases/download/v0.2.14/QuantaTray-v0.2.14-win-x64-setup.exe)
+- [Portable ZIP](https://github.com/ukr8b3g-cmyk/QuotaTray/releases/download/v0.2.14/QuantaTray-v0.2.14-win-x64-portable.zip)
+- [SHA-256チェックサム](https://github.com/ukr8b3g-cmyk/QuotaTray/releases/download/v0.2.14/SHA256SUMS.txt)
 
-### v0.2.13の変更点
+### v0.2.14の変更点
 
 新しい正式版が公開されたときに、Windowsのトレイ通知でお知らせできるようになりました。通知を使うには「設定」→「通知」で「新しいバージョンを通知する」をオンにして保存してください。初期設定はオフです。
 
 - QuantaTrayの起動中に24時間に1回、GitHubの最新の正式リリースを確認します。下書きとプレリリースは対象外です。
 - 新しい版の通知は各バージョンにつき1回です。通知を見逃しても、トレイアイコンの右クリックメニューから同じリリースページを開けます。
-- ダウンロードとインストールは手動です。v0.2.12以前をお使いの場合は、まず上のリンクからv0.2.13に更新してください。
+- ダウンロードとインストールは手動です。v0.2.12以前をお使いの場合は、まず上のリンクからv0.2.14に更新してください。
 
 Windowsの実機で、更新通知をクリックして対象のリリースページが開くことを確認しました。
 
@@ -122,7 +122,7 @@ QuantaTrayはバックグラウンドで `codex app-server --stdio` を起動し
 
 #### Installer版
 
-1. `QuantaTray-v0.2.13-win-x64-setup.exe` をダウンロードします。
+1. `QuantaTray-v0.2.14-win-x64-setup.exe` をダウンロードします。
 2. セットアップを実行します。
 3. インストール後、QuantaTrayがタスクトレイに常駐します。
 
@@ -134,7 +134,7 @@ QuantaTrayはバックグラウンドで `codex app-server --stdio` を起動し
 
 #### Portable ZIP版
 
-1. `QuantaTray-v0.2.13-win-x64-portable.zip` をダウンロードします。
+1. `QuantaTray-v0.2.14-win-x64-portable.zip` をダウンロードします。
 2. ZIP全体を書き込み可能なフォルダーへ展開します。
 3. `QuantaTray.exe` を実行します。
 
@@ -217,17 +217,17 @@ QuantaTray is not an official OpenAI product and is not affiliated with, endorse
 
 ### Download
 
-- [Windows Installer (recommended)](https://github.com/ukr8b3g-cmyk/QuotaTray/releases/download/v0.2.13/QuantaTray-v0.2.13-win-x64-setup.exe)
-- [Portable ZIP](https://github.com/ukr8b3g-cmyk/QuotaTray/releases/download/v0.2.13/QuantaTray-v0.2.13-win-x64-portable.zip)
-- [SHA-256 checksums](https://github.com/ukr8b3g-cmyk/QuotaTray/releases/download/v0.2.13/SHA256SUMS.txt)
+- [Windows Installer (recommended)](https://github.com/ukr8b3g-cmyk/QuotaTray/releases/download/v0.2.14/QuantaTray-v0.2.14-win-x64-setup.exe)
+- [Portable ZIP](https://github.com/ukr8b3g-cmyk/QuotaTray/releases/download/v0.2.14/QuantaTray-v0.2.14-win-x64-portable.zip)
+- [SHA-256 checksums](https://github.com/ukr8b3g-cmyk/QuotaTray/releases/download/v0.2.14/SHA256SUMS.txt)
 
-### What's new in v0.2.13
+### What's new in v0.2.14
 
 QuantaTray can now notify you when a new stable version is available. To opt in, open **Settings → Notifications**, turn on **Notify me about new versions**, and save. Notifications are off by default.
 
 - While QuantaTray is running, it checks GitHub for the latest stable release once every 24 hours. Drafts and prereleases are excluded.
 - Each newer version is announced once. Click the notification to open its release page, or open the same page later from the tray icon’s right-click menu.
-- Downloads and installation are manual. If you use v0.2.12 or earlier, update to v0.2.13 using the links above to start receiving notifications.
+- Downloads and installation are manual. If you use v0.2.12 or earlier, update to v0.2.14 using the links above to start receiving notifications.
 
 On Windows, clicking the update notification was verified to open the corresponding GitHub release page.
 
@@ -265,7 +265,7 @@ QuantaTray launches `codex app-server --stdio` in the background. The Codex desk
 
 ### Install
 
-For the installer, run `QuantaTray-v0.2.13-win-x64-setup.exe`. For the portable edition, extract the entire ZIP to a writable folder and run `QuantaTray.exe`; portable data is stored in the adjacent `data` folder.
+For the installer, run `QuantaTray-v0.2.14-win-x64-setup.exe`. For the portable edition, extract the entire ZIP to a writable folder and run `QuantaTray.exe`; portable data is stored in the adjacent `data` folder.
 
 ### Privacy and security
 
